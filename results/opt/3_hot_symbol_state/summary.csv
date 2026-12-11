@@ -1,0 +1,2 @@
+book,label,messages,msgs_per_sec,p50_ns,p90_ns,p99_ns,p999_ns,max_ns
+fast,"FastBook (flat array + open addressing)",50000000,2284238,325,705,2779,6599,16327110

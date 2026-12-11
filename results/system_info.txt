@@ -1,0 +1,13 @@
+date: 2026-12-11T19:15:52Z
+cpu: AMD Ryzen 7 5700U with Radeon Graphics
+logical cpus: 16
+pinned: bench_books and feed handler on cpu 15, replayer on cpu 13 (taskset)
+governor: unavailable: no cpufreq in this kernel (VM/WSL2); the host's power settings control clocks
+tsc: constant_tsc nonstop_tsc 
+kernel: Linux 6.6.87.2-microsoft-standard-WSL2
+virtualization: WSL2 (Hyper-V VM). taskset pins to a virtual CPU; the host scheduler can still move it.
+memory: 6.7Gi
+compiler: g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+cmake: cmake version 3.30.5
+build flags:  -O2 -march=native -DNDEBUG (CMAKE_BUILD_TYPE=Release)
+data file: /home/smit_pawar/itch_data/12302019.NASDAQ_ITCH50 (8251407909 bytes)

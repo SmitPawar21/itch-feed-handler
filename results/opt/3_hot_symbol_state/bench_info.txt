@@ -1,0 +1,12 @@
+file: /home/smit_pawar/itch_data/12302019.NASDAQ_ITCH50
+measured range: first 50000000 messages, 1558915735 bytes
+page-cache residency before timing: 100.0%
+runs: 5 (+1 warm-up per book), books interleaved, median reported
+throughput: parse + book update, all framed messages / wall time (steady_clock)
+latency: per book-update callback (A F E C X D U), parse excluded
+timer: tsc (rdtsc/rdtscp + lfence, 0.6030 ns/tick calibrated)
+timer overhead subtracted: 54 ns (median of 1M empty measurements)
+percentiles: upper edge of histogram bucket (exact below 1 us, <=1% above)
+compiler: g++ 13.3.0
+flags:  -O2 -march=native -DNDEBUG (CMAKE_BUILD_TYPE=Release)
+FastBookConfig: max_orders=8388608 max_symbols=16384 levels_per_side=1024 overflow_bytes=268435456

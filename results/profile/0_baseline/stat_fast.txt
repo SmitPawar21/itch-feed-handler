@@ -1,0 +1,25 @@
+Events disabled
+Events enabled
+Events disabled
+Events enabled
+Events disabled
+Events enabled
+Events disabled
+
+ Performance counter stats for '/mnt/b/placement course/ITCH_feed_handler/build/release/bench/profile_book /home/smit_pawar/itch_data/12302019.NASDAQ_ITCH50 --book fast --limit 50000000 --passes 3':
+
+      127521378056      cycles:u                                                                (85.70%)
+       45641918912      instructions:u                   #    0.36  insn per cycle            
+                                                  #    0.17  stalled cycles per insn     (85.72%)
+        8825244685      branch-instructions:u                                                   (85.71%)
+         309074839      branch-misses:u                  #    3.50% of all branches             (85.72%)
+        2768227006      cache-references:u                                                      (85.73%)
+        1164544864      cache-misses:u                   #   42.07% of all cache refs           (85.71%)
+        7783809602      stalled-cycles-frontend:u        #    6.10% frontend cycles idle        (85.71%)
+
+     167.056209121 seconds time elapsed
+
+       0.000000000 seconds user
+       0.000000000 seconds sys
+
+

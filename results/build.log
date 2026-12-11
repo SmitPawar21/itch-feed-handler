@@ -1,0 +1,48 @@
+-- Configuring done (4.1s)
+-- Generating done (5.9s)
+-- Build files have been written to: /mnt/b/placement course/ITCH_feed_handler/build/release
+gmake[1]: Warning: File 'CMakeFiles/Makefile2' has modification time 1.7 s in the future
+gmake[2]: Warning: File 'CMakeFiles/itch_core.dir/progress.make' has modification time 1.1 s in the future
+gmake[2]: Warning: File '_deps/googletest-build/googletest/CMakeFiles/gtest.dir/progress.make' has modification time 0.94 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: Warning: File '_deps/googletest-build/googletest/CMakeFiles/gtest.dir/compiler_depend.make' has modification time 1.8 s in the future
+gmake[2]: Warning: File 'CMakeFiles/itch_core.dir/compiler_depend.make' has modification time 1.4 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 16%] Built target itch_core
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 22%] Built target gtest
+gmake[2]: Warning: File 'CMakeFiles/itch_stats.dir/compiler_depend.make' has modification time 1.8 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: Warning: File 'CMakeFiles/itch_replayer.dir/compiler_depend.make' has modification time 1.8 s in the future
+[ 27%] Built target itch_stats
+gmake[2]: Warning: File 'CMakeFiles/itch_book.dir/compiler_depend.make' has modification time 1.8 s in the future
+gmake[2]: Warning: File 'CMakeFiles/itch_diff.dir/compiler_depend.make' has modification time 1.8 s in the future
+gmake[2]: Warning: File 'bench/CMakeFiles/profile_book.dir/compiler_depend.make' has modification time 1.8 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 33%] Built target itch_replayer
+gmake[2]: Warning: File 'CMakeFiles/itch_feed_handler.dir/compiler_depend.make' has modification time 1.7 s in the future
+[ 41%] Built target itch_book
+[ 44%] Built target itch_diff
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 50%] Built target profile_book
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 55%] Built target itch_feed_handler
+gmake[2]: Warning: File 'bench/CMakeFiles/bench_books.dir/compiler_depend.make' has modification time 1.7 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+gmake[2]: Warning: File '_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/compiler_depend.make' has modification time 1.8 s in the future
+[ 61%] Built target bench_books
+gmake[2]: Warning: File '_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/compiler_depend.make' has modification time 1.8 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 66%] Built target gtest_main
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 72%] Built target gmock
+gmake[2]: Warning: File '_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/compiler_depend.make' has modification time 1.8 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[ 77%] Built target gmock_main
+gmake[2]: Warning: File 'tests/CMakeFiles/unit_tests.dir/compiler_depend.make' has modification time 0.49 s in the future
+gmake[2]: warning:  Clock skew detected.  Your build may be incomplete.
+[100%] Built target unit_tests
+gmake[1]: warning:  Clock skew detected.  Your build may be incomplete.

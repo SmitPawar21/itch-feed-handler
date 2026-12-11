@@ -1,0 +1,4 @@
+# Repo lives on a Windows drive but builds in Linux/WSL: force LF so
+# bash scripts don't break with "\r: command not found".
+* text=auto eol=lf
+*.itch binary
